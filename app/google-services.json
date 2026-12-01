@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1071791715999",
+    "project_id": "nukkadkart-18efd",
+    "storage_bucket": "nukkadkart-18efd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071791715999:android:a17d32c34ffb92ad0d54aa",
+        "android_client_info": {
+          "package_name": "com.nukkadkart.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuKIokbmPbjtDYnL4WxmzYbXB2Nplxd_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
